@@ -1,0 +1,20 @@
+# pagination-playground/.gitignore
+
+# Go
+backend/bin/
+backend/*.exe
+
+# Env files — never commit these
+backend/.env
+backend/.envrc
+.env
+
+# sqlc generated output (optional — some teams commit it, some don't)
+# backend/internal/db/
+
+# Node / Next.js (frontend/ already has its own, this is a safety net)
+frontend/.next/
+frontend/node_modules/
+
+# macOS
+.DS_Store
